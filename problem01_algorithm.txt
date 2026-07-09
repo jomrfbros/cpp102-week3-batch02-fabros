@@ -1,0 +1,7 @@
+Step 1: Start
+Step 2: Asks for weekly budget. Stored it as Weekly budget 1
+Step 3: Asks for weekly budget. Stored it as Weekly budget 2
+Step 4: Compute the sum = weekly budget 1 + weekly budget 2 =
+Step 5: Compute the balance = sum - total expenses =
+Step 6: Display balance
+Step 7: End

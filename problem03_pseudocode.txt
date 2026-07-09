@@ -1,0 +1,6 @@
+START
+INPUT NBprice 
+INPUT NBquantity
+PROCESS total item = NBquantity
+DISPLAY total item
+END

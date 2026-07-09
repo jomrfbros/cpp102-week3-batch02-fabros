@@ -1,0 +1,11 @@
+START
+INPUT weekly budget 1 
+INPUT weekly budget 2
+INPUT expenses 1
+INPUT expenses 2
+PROCESS sum = weekly budget 1 + weekly budget 2
+PROCESS total expenses = expenses 1 + expenses 2 
+PROCESS balance = sum - total expenses 
+DISPLAY balance
+END 
+

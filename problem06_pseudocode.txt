@@ -1,0 +1,7 @@
+START
+INPUT DL
+INPUT ND
+INPUT CB1
+PROCESS total weekly allowance = (DL x ND + CB1)
+DISPLAY total weekly allowance
+END

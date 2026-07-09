@@ -1,0 +1,7 @@
+START
+INPUT A
+INPUT Q
+INPUT R
+PROCESS overall performance score = (A(0.2) + Q(0.3) + R(0.5)).
+DISPLAY overall performance score
+END

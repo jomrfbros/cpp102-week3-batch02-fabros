@@ -1,0 +1,12 @@
+START
+INPUT G1
+INPUT G2
+INPUT G3
+PROCESS total price of grocery = (G1 + G2 + G3)
+INPUT Q1
+INPUT Q2
+INPUT Q3
+PROCESS total of quantity of grocery = (Q1 + Q2 + Q3)
+PROCESS total bill = (total price of grocery x total quantity of grocery)
+DISPLAY total bill
+END

@@ -1,0 +1,6 @@
+START
+INPUT TB 
+INPUT TH
+PROCESS area = TH x TB/2 =
+DISPLAY area
+END

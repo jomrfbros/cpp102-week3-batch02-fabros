@@ -1,0 +1,13 @@
+Step 1: Start.
+Step 2: Ask the user to enter the price of First grocery item. Store it as G1.
+Step 3: Ask the user to enter the price of Second grocery item. Store it as G2.
+Step 4: Ask the user to enter the price of Third grocery item. Store it as G3.
+Step 5: compute the total price of grocery = (G1 + G2 + G3).
+Step 5: Ask the user to enter the quantity of First grocery item. Store it as Q1.
+Step 6: Ask the user to enter the quantity of Second grocery item. Store it as Q2.
+Step 7: Ask the user to enter the quantity of Third grocery item. Store it as Q3.
+Step 8: compute the total quantity of grocery = (Q1 + Q2 + Q3).
+Step 9: compute the total bill = (total price of grocery x total quantity of grocery).
+Step 10: Display total bill.
+Step 11: End.
+

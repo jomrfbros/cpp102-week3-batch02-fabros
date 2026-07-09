@@ -1,0 +1,6 @@
+Step 1: Start
+Step 2: Ask the base of Triangle. Stored it as TB
+Step 3: Ask the height of Triangle. Stored it as TH
+Step 4: Computes the area = TH x TB/2 =
+Step 5: Display the area
+Step 6. End

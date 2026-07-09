@@ -1,0 +1,6 @@
+Step 1: Start
+Step 2: Ask the price per notebook. Stored it as NBprice
+Step 3: Ask the quantity of notebook. Stored it as NBquantity
+Step 4: Compute item total = NBquantity
+Step 5: Display item total
+Step 6: End
